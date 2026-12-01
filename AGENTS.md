@@ -2,6 +2,7 @@
 <!-- superpowers version: v6.4.2 -->
 <!-- vscode_ghcopilot_superpowers commit: ce661d1 -->
 <!-- generated_at: 2026-11-24T22:58:53Z -->
+
 ## CCBR Superpowers integration
 
 Approved Superpowers skills may be available as personal Agent Skills under `~/.claude/skills/`. The local installation is managed separately. This repository policy determines whether a skill should be invoked; discovery alone never requires its use. Once deliberately selected, follow the chosen skill's workflow.
